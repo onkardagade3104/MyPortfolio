@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onkar Dagade | Data Analyst Portfolio</title>
+    <meta name="description" content="Portfolio of Onkar Dagade, a Data Analyst specializing in Python, MySQL, Power BI, Tableau, and Excel. Transforming data into actionable insights.">
+    <meta name="keywords" content="Onkar Dagade, Data Analyst, Python, SQL, Power BI, Tableau, Portfolio, Resume, Data Science">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-spy="scroll" data-target=".navbar-header" data-offset="150">
+    <!-- Background Elements -->
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+    <div class="grid-overlay"></div>
+    <!-- Floating Particle Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+    <!-- Cursor Spotlight -->
+    <div class="cursor-spotlight" id="cursor-spotlight"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar-header">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>Onkar<span class="logo-dot">.</span><span class="logo-role">Data</span><span class="logo-bracket">&gt;</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home-section" class="nav-link active">Home</a>
+                <a href="#about-section" class="nav-link">About</a>
+                <a href="#education-section" class="nav-link">Education</a>
+                <a href="#skills-section" class="nav-link">Skills</a>
+                <a href="#projects-section" class="nav-link">Projects</a>
+                <a href="#certification-section" class="nav-link">Certifications</a>
+                <a href="#contact-section" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <a href="#contact-section" class="btn btn-primary btn-sm">Hire Me</a>
+                <button class="menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav">
+        <button class="mobile-nav-close" aria-label="Close Menu">
+            <i data-lucide="x"></i>
+        </button>
+        <a href="#home-section" class="mobile-nav-link">Home</a>
+        <a href="#about-section" class="mobile-nav-link">About</a>
+        <a href="#education-section" class="mobile-nav-link">Education</a>
+        <a href="#skills-section" class="mobile-nav-link">Skills</a>
+        <a href="#projects-section" class="mobile-nav-link">Projects</a>
+        <a href="#certification-section" class="mobile-nav-link">Certifications</a>
+        <a href="#contact-section" class="mobile-nav-link">Contact</a>
+        <div class="mobile-nav-actions">
+            <a href="#contact-section" class="btn btn-primary">Hire Me</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home-section" class="hero-section hero-redesign">
+            <div class="container hero-container">
+                <div class="hero-content reveal reveal-left">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> Open for Projects
+                    </div>
+                    <span class="subheading text-primary-gradient">Hello!</span>
+                    <h1 class="hero-title mt-2">
+                        I'm <span class="text-gradient">Onkar Dagade</span>
+                    </h1>
+                    <h2 class="hero-subtitle mb-4">
+                        A <span id="typewriter" class="typewriter-text"></span><span class="typewriter-cursor">|</span>
+                    </h2>
+                    <div class="hero-actions">
+                        <a href="#contact-section" class="btn btn-primary">
+                            <span>Hire Me</span>
+                            <i data-lucide="send"></i>
+                        </a>
+                        <a href="#projects-section" class="btn btn-outline">
+                            <span>My Works</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-side reveal reveal-right">
+                    <div class="hero-img-card">
+                        <div class="hero-img-backdrop"></div>
+                        <img src="profile.png" alt="Onkar Dagade Profile" class="hero-profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about-section" class="about-section section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Left: Profile Image Frame -->
+                    <div class="about-column-left reveal reveal-left">
+                        <div class="about-image-card">
+                            <div class="about-image-glow"></div>
+                            <img src="profile.png" alt="Onkar Dagade About" class="about-profile-img">
+                        </div>
+                    </div>
+
+                    <!-- Right: Story & Profile Info List -->
+                    <div class="about-column-right reveal reveal-right">
+                        <div class="section-header text-left">
+                            <span class="big-watermark">About</span>
+                            <h2 class="section-title">About Me</h2>
+                        </div>
+                        <p class="about-intro">
+                            I hold a **B.Sc. in Computer Science**, giving me a strong foundation in algorithmic logic, data processing principles, and backend scripting. My ultimate focus lies in the data analysis space, leveraging structured queries and analytics modules to extract business patterns and insights.
+                        </p>
+                        
+                        <ul class="about-info-list mt-4">
+                            <li><span class="info-label">Name:</span> <span class="info-val">Onkar Abhiman Dagade</span></li>
+                            <li><span class="info-label">Date of birth:</span> <span class="info-val">June 01, 2005</span></li>
+                            <li><span class="info-label">Address:</span> <span class="info-val">Maharashtra, India</span></li>
+                            <li><span class="info-label">Email:</span> <span class="info-val">onkardagade91@gmail.com</span></li>
+                            <li><span class="info-label">Phone:</span> <span class="info-val">+91 9146416689</span></li>
+                        </ul>
+
+                        <div class="about-counter-action mt-5">
+                            <div class="counter-box">
+                                <span class="counter-num text-gradient">02+</span>
+                                <span class="counter-label">Academic Projects</span>
+                            </div>
+                            <a href="#" class="btn btn-primary" id="cv-download-btn">
+                                <i data-lucide="download"></i>
+                                <span>Download CV</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education-section" class="education-section section-padding bg-secondary-adjust">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="big-watermark">Timeline</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+
+                <div class="timeline-grid">
+                    <!-- Education 1 -->
+                    <div class="timeline-card reveal reveal-left delay-1">
+                        <div class="timeline-bullet"></div>
+                        <div class="timeline-date">2023 - 2026</div>
+                        <h3 class="timeline-degree">Bachelor's Degree of B.Sc. (Computer Science)</h3>
+                        <span class="timeline-inst">Savitribai Phule Pune University Affiliated College</span>
+                        <p class="timeline-desc mt-3">
+                            Acquired rigorous training in computational logic, database systems schema design, structural algorithms, and object-oriented programming methodologies. Special interest in utilizing scripting languages for analysis.
+                        </p>
+                    </div>
+
+                    <!-- Education 2 -->
+                    <div class="timeline-card reveal reveal-left delay-2">
+                        <div class="timeline-bullet"></div>
+                        <div class="timeline-date">2021 - 2023</div>
+                        <h3 class="timeline-degree">Higher Secondary Certificate (HSC) - Science</h3>
+                        <span class="timeline-inst">Maharashtra State Board</span>
+                        <p class="timeline-desc mt-3">
+                            Completed advanced coursework in Mathematics, Physics, and Computer Sciences. Formulated initial scripting applications, igniting interest in analytical pipelines and structured databases.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills-section" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="big-watermark">Expertise</span>
+                    <h2 class="section-title">My Skills</h2>
+                </div>
+
+                <div class="skills-split-grid">
+                    <!-- Column 1: Data Analytics & Scripting -->
+                    <div class="skills-box reveal reveal-left">
+                        <h3 class="skills-box-title"><i data-lucide="code-2" class="text-primary mr-2"></i> Data Science & Coding</h3>
+                        
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <h3>Python</h3>
+                                <span class="progress-percent" data-target="85">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill color-1" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <h3>Pandas & NumPy</h3>
+                                <span class="progress-percent" data-target="90">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill color-2" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <h3>Matplotlib & Seaborn</h3>
+                                <span class="progress-percent" data-target="80">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill color-3" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Databases & Business Intelligence -->
+                    <div class="skills-box reveal reveal-right">
+                        <h3 class="skills-box-title"><i data-lucide="database" class="text-accent mr-2"></i> Databases & BI Tools</h3>
+
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <h3>MySQL</h3>
+                                <span class="progress-percent" data-target="85">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill color-4" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <h3>Power BI</h3>
+                                <span class="progress-percent" data-target="80">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill color-5" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <h3>Tableau</h3>
+                                <span class="progress-percent" data-target="75">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill color-6" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-wrap">
+                            <div class="progress-info">
+                                <h3>Microsoft Excel</h3>
+                                <span class="progress-percent" data-target="90">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill color-1" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects-section" class="projects-section section-padding bg-secondary-adjust">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="big-watermark">Works</span>
+                    <h2 class="section-title">Projects</h2>
+                </div>
+
+                <div class="projects-grid-redesign">
+                    <!-- Project 1: Titan ChronoAnalytics -->
+                    <div class="project-card-link reveal reveal-scale delay-1">
+                        <div class="project-img-wrapper">
+                            <div class="titan-analytics-visual">
+                                <div class="ta-header">
+                                    <span class="ta-badge">ML</span>
+                                    Titan ChronoAnalytics
+                                </div>
+                                <!-- Cluster scatter dots -->
+                                <div class="ta-cluster-area">
+                                    <span class="ta-dot cluster-a" style="left:18%;top:30%"></span>
+                                    <span class="ta-dot cluster-a" style="left:24%;top:42%"></span>
+                                    <span class="ta-dot cluster-a" style="left:14%;top:55%"></span>
+                                    <span class="ta-dot cluster-b" style="left:55%;top:25%"></span>
+                                    <span class="ta-dot cluster-b" style="left:62%;top:38%"></span>
+                                    <span class="ta-dot cluster-c" style="left:75%;top:55%"></span>
+                                    <span class="ta-dot cluster-c" style="left:68%;top:68%"></span>
+                                    <span class="ta-dot cluster-d" style="left:38%;top:62%"></span>
+                                    <span class="ta-dot cluster-d" style="left:45%;top:72%"></span>
+                                </div>
+                                <!-- Forecast line -->
+                                <svg class="ta-forecast-svg" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+                                    <polyline points="5,32 20,28 35,24 50,20 65,15 80,10 95,6 110,3"
+                                        fill="none" stroke="url(#fcGrad)" stroke-width="2" stroke-linecap="round"/>
+                                    <defs>
+                                        <linearGradient id="fcGrad" x1="0" y1="0" x2="1" y2="0">
+                                            <stop offset="0%" stop-color="hsl(195,90%,55%)"/>
+                                            <stop offset="100%" stop-color="hsl(335,90%,65%)"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <div class="ta-footer-tags">
+                                    <span>K-Means</span><span>Random Forest</span><span>EDA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-overlay-info">
+                            <div class="project-cat">Python / Scikit-Learn / Jupyter Notebook</div>
+                            <h3 class="project-name">Titan ChronoAnalytics</h3>
+                            <p class="project-hover-desc">Predictive analytics pipeline for Titan Watch Company — K-Means customer segmentation, Random Forest demand forecasting, and multi-brand revenue EDA across Sonata, Fastrack, Raga &amp; Nebula brands.</p>
+                            <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:0.5rem;">
+                                <a href="https://onkardagade3104.github.io/Titan/" target="_blank" rel="noopener noreferrer" class="project-view-btn">
+                                    <i data-lucide="external-link"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/onkardagade3104/titan-chronoanalytics" target="_blank" rel="noopener noreferrer" class="project-view-btn" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);">
+                                    <i data-lucide="github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: ExamRoom Mapper (ExamSync) -->
+                    <div class="project-card-link reveal reveal-scale delay-2">
+                        <div class="project-img-wrapper">
+                            <div class="seating-chart-visual">
+                                <div class="sc-header">
+                                    <span style="color:hsl(195,90%,65%);font-weight:800;">ExamSync</span>
+                                    &nbsp;· Classroom 204B
+                                </div>
+                                <div class="sc-seat-grid">
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat empty"></span>
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat empty"></span>
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat empty"></span>
+                                    <span class="sc-seat active"></span>
+                                    <span class="sc-seat active"></span>
+                                </div>
+                                <div class="sc-live-badge">
+                                    <span class="sc-live-dot"></span> Live on Vercel
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-overlay-info">
+                            <div class="project-cat">Python / Flask / pdfplumber / ReportLab</div>
+                            <h3 class="project-name">ExamRoom Mapper</h3>
+                            <p class="project-hover-desc">Intelligent exam seating &amp; supervisor allocation system. Extracts timetable data from PDFs, auto-assigns students to rooms by capacity, and generates printable seating reports.</p>
+                            <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:0.5rem;">
+                                <a href="https://examroommapper.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-view-btn">
+                                    <i data-lucide="external-link"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/onkardagade3104" target="_blank" rel="noopener noreferrer" class="project-view-btn" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);">
+                                    <i data-lucide="github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- Certification Section -->
+        <section id="certification-section" class="certification-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="big-watermark">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card reveal reveal-scale delay-1">
+                        <div class="cert-icon-box">
+                            <i data-lucide="award" class="cert-icon text-primary"></i>
+                        </div>
+                        <h3 class="cert-title">Python Data Analyst</h3>
+                        <p class="cert-authority">Advanced Analytics using Pandas, NumPy & SciPy</p>
+                        <span class="cert-date">Issued: Jan 2026</span>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card reveal reveal-scale delay-2">
+                        <div class="cert-icon-box">
+                            <i data-lucide="award" class="cert-icon text-accent"></i>
+                        </div>
+                        <h3 class="cert-title">SQL Database Specialist</h3>
+                        <p class="cert-authority">Relational Databases, Optimization, and Queries</p>
+                        <span class="cert-date">Issued: Nov 2025</span>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card reveal reveal-scale delay-3">
+                        <div class="cert-icon-box">
+                            <i data-lucide="award" class="cert-icon text-accent-2"></i>
+                        </div>
+                        <h3 class="cert-title">Power BI & Tableau Dashboarding</h3>
+                        <p class="cert-authority">Interactive Business Reports and Executive Visualizations</p>
+                        <span class="cert-date">Issued: Sep 2025</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dedicated Banner Section -->
+        <section class="hireme-banner section-padding">
+            <div class="hireme-backdrop"></div>
+            <div class="container">
+                <div class="hireme-content reveal">
+                    <h2>Dedicated <span class="text-gradient">Data Analyst & Python Programmer</span> Exploring New Challenges and Better Opportunities</h2>
+                    <p class="mt-3">Ready to bring robust computational algorithms, automated reporting scripts, and visual analytical grids to your team.</p>
+                    <a href="#contact-section" class="btn btn-primary mt-4">Hire me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact-section" class="contact-section section-padding bg-secondary-adjust">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="big-watermark">Connect</span>
+                    <h2 class="section-title">Contact Me</h2>
+                </div>
+
+                <!-- Info Cards -->
+                <div class="contact-info-row reveal">
+                    <div class="contact-box-card">
+                        <div class="c-icon-wrapper">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <h3>Address</h3>
+                        <p>Maharashtra, India</p>
+                    </div>
+
+                    <div class="contact-box-card">
+                        <div class="c-icon-wrapper">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <h3>Contact Number</h3>
+                        <p><a href="tel:+919146416689">+91 9146416689</a></p>
+                    </div>
+
+                    <div class="contact-box-card">
+                        <div class="c-icon-wrapper">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <h3>Email Address</h3>
+                        <p><a href="mailto:onkardagade91@gmail.com">onkardagade91@gmail.com</a></p>
+                    </div>
+
+                    <div class="contact-box-card">
+                        <div class="c-icon-wrapper">
+                            <i data-lucide="globe"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p><a href="https://github.com/onkardagade3104" target="_blank" rel="noopener noreferrer">github.com/onkardagade3104</a></p>
+                    </div>
+                </div>
+
+                <div class="form-wrapper-block reveal mt-5">
+                    <h3 class="form-header-title">Have a Question?</h3>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="form-name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="form-email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="form-subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-message" rows="6" placeholder="Message" required></textarea>
+                        </div>
+                        <div class="form-submit-row">
+                            <button type="submit" class="btn btn-primary py-3 px-5">
+                                <span>Send Message</span>
+                            </button>
+                        </div>
+                        <div id="form-status" class="form-status-message mt-3"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="ftco-footer section-padding">
+        <div class="container footer-container">
+            <div class="footer-social-links">
+                <a href="https://www.linkedin.com/in/onkar-dagade-1312473b8" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                    <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+                <a href="https://github.com/onkardagade3104" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                    <i data-lucide="github"></i> GitHub
+                </a>
+                <a href="mailto:onkardagade91@gmail.com" class="footer-social-link">
+                    <i data-lucide="mail"></i> Email
+                </a>
+            </div>
+            <p class="copyright-text mt-4">&copy; 2026 Onkar Abhiman Dagade. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
