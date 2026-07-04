@@ -341,7 +341,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const downloadBtn = document.getElementById('cv-download-btn');
     if (downloadBtn) {
         downloadBtn.addEventListener('click', e => {
-            e.preventDefault();
+            // Allow native download behavior by not calling e.preventDefault()
             const orig = downloadBtn.innerHTML;
             downloadBtn.innerHTML = `<i data-lucide="loader" class="animate-spin"></i> <span>Preparing CV…</span>`;
             if (window.lucide) window.lucide.createIcons();
